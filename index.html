@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A.L.M.A. | Applied Literacy &amp; Mathematical Application</title>
+  <meta
+    name="description"
+    content="A.L.M.A. empowers students and communities through applied literacy and mathematics—connecting classroom learning to real-world STEM, entrepreneurship, and leadership."
+  />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tabler Icons Pack -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.31.0/dist/tabler-icons.min.css"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: "#0A224E",
+            navyDeep: "#061838",
+            flameBlue: "#0D4F9B",
+            flameYellow: "#E8AC1C",
+            flameYellowHover: "#D49910",
+            goldSoft: "#FDF6DF",
+            surfaceSoft: "#F5F8FC",
+          },
+          fontFamily: {
+            sans: ["Inter", "system-ui", "sans-serif"],
+            display: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-white text-slate-800 antialiased selection:bg-flameYellow selection:text-navy">
+  <a
+    href="#main-content"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-navy focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+  >
+    Skip to main content
+  </a>
+
+  <!-- Header & Navigation -->
+  <header
+    id="site-header"
+    class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur-md transition-shadow duration-200"
+  >
+    <div class="mx-auto flex min-h-[82px] max-w-[1200px] items-center justify-between gap-4 px-5 sm:px-6">
+      <a href="index.html" class="shrink-0" aria-label="A.L.M.A. Home">
+        <img
+          src="logo.png"
+          alt="A.L.M.A. — Applied Literacy & Mathematical Application"
+          class="h-14 w-auto object-contain"
+        />
+      </a>
+
+      <button
+        id="nav-toggle"
+        class="inline-flex items-center justify-center rounded-lg border border-slate-200 p-2 text-2xl text-navy lg:hidden"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <i class="ti ti-menu-2" aria-hidden="true"></i>
+      </button>
+
+      <nav
+        id="primary-nav"
+        aria-label="Primary navigation"
+        class="hidden w-full flex-col items-start gap-4 border-t border-slate-200 bg-white py-5 lg:static lg:flex lg:w-auto lg:flex-row lg:items-center lg:gap-5 lg:border-none lg:bg-transparent lg:py-0"
+      >
+        <ul class="flex w-full flex-col gap-1 lg:w-auto lg:flex-row lg:items-center lg:gap-1.5">
+          <li>
+            <a
+              href="index.html"
+              aria-current="page"
+              class="inline-flex items-center rounded-lg bg-navy px-3.5 py-2 text-sm font-semibold text-white"
+            >
+              Home
+            </a>
+          </li>
+
+          <li class="has-dropdown relative">
+            <button
+              class="dropdown-trigger inline-flex w-full items-center justify-between gap-1 rounded-lg px-3 py-2 text-sm font-semibold text-slate-700 transition hover:bg-surfaceSoft hover:text-flameBlue lg:w-auto"
+              aria-expanded="false"
+            >
+              About A.L.M.A.
+              <i class="ti ti-chevron-down text-xs transition-transform duration-200" aria-hidden="true"></i>
+            </button>
+            <ul class="dropdown-menu hidden lg:absolute lg:left-0 lg:top-full lg:mt-2 lg:min-w-[230px] lg:rounded-xl lg:border lg:border-slate-200 lg:bg-white lg:p-2 lg:shadow-xl">
+              <li><a href="about.html" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-surfaceSoft hover:text-flameBlue">Overview &amp; Story</a></li>
+              <li><a href="about.html#vision-mission" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-surfaceSoft hover:text-flameBlue">Vision &amp; Mission</a></li>
+              <li><a href="about.html#goals" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-surfaceSoft hover:text-flameBlue">Core Goals</a></li>
+              <li><a href="about.html#leadership" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-surfaceSoft hover:text-flameBlue">Leadership</a></li>
+            </ul>
+          </li>
+
+          <li class="has-dropdown relative">
+            <button
+              class="dropdown-trigger inline-flex w-full items-center justify-between gap-1 rounded-lg px-3 py-2 text-sm font-semibold text-slate-700 transition hover:bg-surfaceSoft hover:text-flameBlue lg:w-auto"
+              aria-expanded="false"
+            >
+              Programs &amp; Initiatives
+              <i class="ti ti-chevron-down text-xs transition-transform duration-200" aria-hidden="true"></i>
+            </button>
+            <ul class="dropdown-menu hidden lg:absolute lg:left-0 lg:top-full lg:mt-2 lg:min-w-[250px] lg:rounded-xl lg:border lg:border-slate-200 lg:bg-white lg:p-2 lg:shadow-xl">
+              <li><a href="programs.html" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-surfaceSoft hover:text-flameBlue">All Programs</a></li>
+              <li><a href="programs.html#academic-enrichment" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-surfaceSoft hover:text-flameBlue">Academic Enrichment</a></li>
+              <li><a href="programs.html#stem-innovation" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-surfaceSoft hover:text-flameBlue">STEM, Technology &amp; Innovation</a></li>
+              <li><a href="programs.html#entrepreneurship" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-surfaceSoft hover:text-flameBlue">Entrepreneurship &amp; Financial Futures</a></li>
+              <li><a href="programs.html#leadership" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-surfaceSoft hover:text-flameBlue">Leadership &amp; Career Exploration</a></li>
+              <li><a href="programs.html#flight-media-lab" class="block rounded-lg px-3 py-2 text-sm font-semibold text-flameBlue hover:bg-goldSoft">Featured: Flight &amp; Media Lab</a></li>
+            </ul>
+          </li>
+
+          <li class="has-dropdown relative">
+            <button
+              class="dropdown-trigger inline-flex w-full items-center justify-between gap-1 rounded-lg px-3 py-2 text-sm font-semibold text-slate-700 transition hover:bg-surfaceSoft hover:text-flameBlue lg:w-auto"
+              aria-expanded="false"
+            >
+              Our Impact
+              <i class="ti ti-chevron-down text-xs transition-transform duration-200" aria-hidden="true"></i>
+            </button>
+            <ul class="dropdown-menu hidden lg:absolute lg:left-0 lg:top-full lg:mt-2 lg:min-w-[220px] lg:rounded-xl lg:border lg:border-slate-200 lg:bg-white lg:p-2 lg:shadow-xl">
+              <li><a href="impact.html" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-surfaceSoft hover:text-flameBlue">Impact Overview</a></li>
+              <li><a href="impact.html#stories" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-surfaceSoft hover:text-flameBlue">Student Experiences</a></li>
+              <li><a href="impact.html#milestones" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-surfaceSoft hover:text-flameBlue">Program Milestones</a></li>
+            </ul>
+          </li>
+
+          <li class="has-dropdown relative">
+            <button
+              class="dropdown-trigger inline-flex w-full items-center justify-between gap-1 rounded-lg px-3 py-2 text-sm font-semibold text-slate-700 transition hover:bg-surfaceSoft hover:text-flameBlue lg:w-auto"
+              aria-expanded="false"
+            >
+              Get Involved
+              <i class="ti ti-chevron-down text-xs transition-transform duration-200" aria-hidden="true"></i>
+            </button>
+            <ul class="dropdown-menu hidden lg:absolute lg:left-0 lg:top-full lg:mt-2 lg:min-w-[220px] lg:rounded-xl lg:border lg:border-slate-200 lg:bg-white lg:p-2 lg:shadow-xl">
+              <li><a href="get-involved.html#partner" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-surfaceSoft hover:text-flameBlue">Partner With Us</a></li>
+              <li><a href="get-involved.html#volunteer" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-surfaceSoft hover:text-flameBlue">Volunteer or Mentor</a></li>
+              <li><a href="get-involved.html#support" class="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-surfaceSoft hover:text-flameBlue">Support Our Mission</a></li>
+            </ul>
+          </li>
+
+          <li>
+            <a href="news-events.html" class="block rounded-lg px-3 py-2 text-sm font-semibold text-slate-700 transition hover:bg-surfaceSoft hover:text-flameBlue">
+              News &amp; Events
+            </a>
+          </li>
+          <li>
+            <a href="contact.html" class="block rounded-lg px-3 py-2 text-sm font-semibold text-slate-700 transition hover:bg-surfaceSoft hover:text-flameBlue">
+              Contact
+            </a>
+          </li>
+        </ul>
+
+        <a
+          href="get-involved.html#support"
+          class="inline-flex shrink-0 items-center gap-2 rounded-full bg-gradient-to-r from-flameYellow to-[#F4C244] px-5 py-2.5 text-sm font-bold text-navy shadow-sm transition hover:-translate-y-0.5 hover:brightness-95"
+        >
+          <i class="ti ti-heart-filled" aria-hidden="true"></i> Donate
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section
+      class="relative flex min-h-[580px] items-center overflow-hidden bg-navyDeep pt-20 pb-36 sm:pt-24 sm:pb-44"
+      aria-labelledby="hero-heading"
+    >
+      <!-- Full-bleed Background Photo (Aligned to top so faces/heads are never cropped) -->
+      <div class="absolute inset-0 z-[1]" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=80"
+          alt=""
+          class="h-full w-full object-cover object-top"
+          onerror="this.style.opacity='0'"
+        />
+      </div>
+
+      <!-- Crisp Left-to-Right Navy Gradient Fade -->
+      <div
+        class="absolute inset-0 z-[2]"
+        style="background: linear-gradient(95deg, #06183A 0%, #0A224E 36%, rgba(10,34,78,0.82) 52%, rgba(10,34,78,0.3) 72%, rgba(10,34,78,0.08) 100%);"
+        aria-hidden="true"
+      ></div>
+
+      <!-- Razor-Sharp Sweeping Ribbon Curves & White Bottom Wave -->
+      <svg
+        class="pointer-events-none absolute inset-x-0 bottom-0 z-[3] h-32 w-full sm:h-44 lg:h-52"
+        viewBox="0 0 1440 220"
+        fill="none"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <defs>
+          <linearGradient id="heroBlueGrad" x1="0" y1="210" x2="1440" y2="20" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#092D6B" />
+            <stop offset="60%" stop-color="#0D4F9B" />
+            <stop offset="100%" stop-color="#1967C2" />
+          </linearGradient>
+          <linearGradient id="heroGoldGrad" x1="0" y1="215" x2="1440" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#D6970F" />
+            <stop offset="55%" stop-color="#E8AC1C" />
+            <stop offset="100%" stop-color="#F8D568" />
+          </linearGradient>
+        </defs>
+        <!-- Flame Blue Sweeping Ribbon -->
+        <path
+          d="M0,212 C480,206 980,164 1440,4 L1440,56 C980,178 480,212 0,216 Z"
+          fill="url(#heroBlueGrad)"
+        />
+        <!-- Flame Yellow Sweeping Ribbon -->
+        <path
+          d="M0,215 C500,210 1000,176 1440,52 L1440,104 C1000,188 500,214 0,218 Z"
+          fill="url(#heroGoldGrad)"
+        />
+        <!-- Clean White Wave Separator -->
+        <path
+          d="M0,217 C500,213 1010,186 1440,100 L1440,220 L0,220 Z"
+          fill="#FFFFFF"
+        />
+      </svg>
+
+      <!-- Hero Content -->
+      <div class="relative z-10 mx-auto w-full max-w-[1200px] px-5 sm:px-6">
+        <div class="max-w-xl">
+          <span class="mb-5 inline-block rounded-full border border-flameYellow/45 bg-flameYellow/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-flameYellow">
+            Exceptional Education Experience
+          </span>
+          <h1
+            id="hero-heading"
+            class="font-display text-4xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-[3.4rem]"
+          >
+            Learning That Moves Beyond
+            <span class="mt-1 block bg-gradient-to-r from-flameYellow via-[#F6C84C] to-[#FBE085] bg-clip-text text-transparent">
+              the Classroom.
+            </span>
+          </h1>
+          <p class="mt-5 max-w-lg text-base leading-relaxed text-slate-200/95 sm:text-lg">
+            Connecting literacy and mathematics to real-world learning, innovation, and opportunity.
+          </p>
+
+          <div class="mt-8 flex flex-wrap gap-3.5">
+            <a
+              href="programs.html"
+              class="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-flameYellow to-[#F4C244] px-6 py-3.5 text-sm font-bold text-navy shadow-md transition hover:-translate-y-0.5 hover:brightness-95"
+            >
+              Explore Our Programs <i class="ti ti-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a
+              href="get-involved.html#partner"
+              class="inline-flex items-center gap-2 rounded-full border border-white/60 bg-navyDeep/40 px-6 py-3.5 text-sm font-bold text-white backdrop-blur-sm transition hover:-translate-y-0.5 hover:border-white hover:bg-white/10"
+            >
+              Partner With A.L.M.A. <i class="ti ti-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About A.L.M.A. / Vision / Mission -->
+    <section class="relative overflow-hidden bg-white pt-6 pb-20 sm:pb-24" aria-labelledby="about-heading">
+        <svg class="pointer-events-none absolute right-6 top-4 hidden h-72 w-auto opacity-[.14] lg:block"
+     viewBox="0 0 200 260" fill="none" aria-hidden="true">
+  <path d="M110 10C150 60 175 100 160 160C150 205 115 235 80 240C120 200 120 150 95 110C85 95 80 70 110 10Z" fill="#E8AC1C" />
+  <path d="M60 250C20 200 30 140 70 100C60 150 80 190 130 215C105 240 85 250 60 250Z" fill="#0D4F9B" />
+</svg>
+
+      <div class="relative z-10 mx-auto max-w-[1200px] px-5 sm:px-6">
+        <div class="grid items-start gap-10 lg:grid-cols-12 lg:gap-0">
+          <!-- Left Column -->
+          <div class="reveal lg:col-span-5 lg:pr-10">
+            <div class="mb-3 flex items-center gap-3">
+              <span class="h-[3px] w-8 rounded-full bg-gradient-to-r from-flameYellow to-[#F6CC55]" aria-hidden="true"></span>
+              <span class="text-xs font-bold uppercase tracking-wider text-flameBlue">About A.L.M.A.</span>
+            </div>
+            <h2 id="about-heading" class="font-display text-2xl font-extrabold leading-tight text-navy sm:text-3xl">
+              Empowering Students.<br />Strengthening Communities.
+            </h2>
+            <p class="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">
+              A.L.M.A. is an Alabama-registered, education-focused nonprofit that helps students and
+              communities turn learning into practical skills for a brighter future.
+            </p>
+            <a
+              href="about.html"
+              class="mt-6 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-navy to-flameBlue px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:-translate-y-0.5"
+            >
+              Our Mission &amp; Vision <i class="ti ti-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <!-- Vertical Gold Fade Separator + Vision + Mission -->
+          <div class="reveal grid gap-10 sm:grid-cols-2 lg:col-span-7 lg:gap-0">
+            <article class="vertical-gold-divider lg:px-10">
+              <i class="ti ti-eye mb-3 inline-block text-3xl text-flameYellowHover" aria-hidden="true"></i>
+              <h3 class="font-display text-lg font-bold text-navy">Our Vision</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                Communities where every learner has the knowledge, confidence, opportunity, and
+                practical skills to achieve academic success and build a fulfilling future.
+              </p>
+            </article>
+
+            <article class="vertical-gold-divider lg:pl-10">
+              <i class="ti ti-target-arrow mb-3 inline-block text-3xl text-flameYellowHover" aria-hidden="true"></i>
+              <h3 class="font-display text-lg font-bold text-navy">Our Mission</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                To empower students and communities through applied literacy and mathematics,
+                transforming knowledge into real-world skills and lifelong readiness.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Program Areas -->
+    <section class="bg-gradient-to-b from-white via-surfaceSoft/70 to-white py-16 sm:py-20" aria-labelledby="programs-heading">
+      <div class="mx-auto max-w-[1200px] px-5 sm:px-6">
+        <!-- Flanked Horizontal Gradient Separator Heading -->
+        <div class="reveal mb-12 flex items-center gap-6">
+          <span class="gold-rule gold-rule--left" aria-hidden="true"></span>
+<h2 id="programs-heading" ...>Our Program Areas</h2>
+<span class="gold-rule gold-rule--right" aria-hidden="true"></span>
+        </div>
+
+        <!-- 4 Minimal Program Cards -->
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="reveal group flex flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-lg">
+            <div class="relative h-40 bg-gradient-to-br from-navy to-flameBlue">
+              <img
+                src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80"
+                alt="Books and academic enrichment materials"
+                loading="lazy"
+                class="h-full w-full object-cover"
+                onerror="this.style.opacity='0'"
+              />
+              <span
+                class="absolute -bottom-6 left-1/2 flex h-12 w-12 -translate-x-1/2 items-center justify-center rounded-full border-2 border-flameYellow bg-white text-xl text-navy shadow-md"
+                aria-hidden="true"
+              >
+                <i class="ti ti-book"></i>
+              </span>
+            </div>
+            <div class="flex flex-1 flex-col px-5 pt-9 pb-6 text-center">
+              <h3 class="font-display text-base font-bold text-navy">Academic Enrichment</h3>
+              <p class="mt-2 flex-1 text-sm text-slate-600">
+                Build strong literacy and mathematics skills applied to real-world tasks.
+              </p>
+              <a
+                href="programs.html#academic-enrichment"
+                class="mt-4 inline-flex items-center justify-center gap-1 text-sm font-bold text-flameBlue transition group-hover:gap-2 hover:text-navy"
+              >
+                Learn More <i class="ti ti-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="reveal group flex flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-lg">
+            <div class="relative h-40 bg-gradient-to-br from-navy to-flameBlue">
+              <img
+                src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=700&q=80"
+                alt="Students working on STEM and robotics engineering"
+                loading="lazy"
+                class="h-full w-full object-cover"
+                onerror="this.style.opacity='0'"
+              />
+              <span
+                class="absolute -bottom-6 left-1/2 flex h-12 w-12 -translate-x-1/2 items-center justify-center rounded-full border-2 border-flameYellow bg-white text-xl text-navy shadow-md"
+                aria-hidden="true"
+              >
+                <i class="ti ti-settings"></i>
+              </span>
+            </div>
+            <div class="flex flex-1 flex-col px-5 pt-9 pb-6 text-center">
+              <h3 class="font-display text-base font-bold text-navy">STEM, Technology &amp; Innovation</h3>
+              <p class="mt-2 flex-1 text-sm text-slate-600">
+                Explore, create, and solve through hands-on engineering and tech.
+              </p>
+              <a
+                href="programs.html#stem-innovation"
+                class="mt-4 inline-flex items-center justify-center gap-1 text-sm font-bold text-flameBlue transition group-hover:gap-2 hover:text-navy"
+              >
+                Learn More <i class="ti ti-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="reveal group flex flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-lg">
+            <div class="relative h-40 bg-gradient-to-br from-navy to-flameBlue">
+              <img
+                src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=80"
+                alt="Young learners exploring entrepreneurship ideas"
+                loading="lazy"
+                class="h-full w-full object-cover"
+                onerror="this.style.opacity='0'"
+              />
+              <span
+                class="absolute -bottom-6 left-1/2 flex h-12 w-12 -translate-x-1/2 items-center justify-center rounded-full border-2 border-flameYellow bg-white text-xl text-navy shadow-md"
+                aria-hidden="true"
+              >
+                <i class="ti ti-bulb"></i>
+              </span>
+            </div>
+            <div class="flex flex-1 flex-col px-5 pt-9 pb-6 text-center">
+              <h3 class="font-display text-base font-bold text-navy">Entrepreneurship &amp; Financial Futures</h3>
+              <p class="mt-2 flex-1 text-sm text-slate-600">
+                Turn ideas into opportunity with practical financial literacy.
+              </p>
+              <a
+                href="programs.html#entrepreneurship"
+                class="mt-4 inline-flex items-center justify-center gap-1 text-sm font-bold text-flameBlue transition group-hover:gap-2 hover:text-navy"
+              >
+                Learn More <i class="ti ti-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="reveal group flex flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-lg">
+            <div class="relative h-40 bg-gradient-to-br from-navy to-flameBlue">
+              <img
+                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=80"
+                alt="Students collaborating on leadership and career exploration"
+                loading="lazy"
+                class="h-full w-full object-cover"
+                onerror="this.style.opacity='0'"
+              />
+              <span
+                class="absolute -bottom-6 left-1/2 flex h-12 w-12 -translate-x-1/2 items-center justify-center rounded-full border-2 border-flameYellow bg-white text-xl text-navy shadow-md"
+                aria-hidden="true"
+              >
+                <i class="ti ti-users"></i>
+              </span>
+            </div>
+            <div class="flex flex-1 flex-col px-5 pt-9 pb-6 text-center">
+              <h3 class="font-display text-base font-bold text-navy">Leadership, Creativity &amp; Career Exploration</h3>
+              <p class="mt-2 flex-1 text-sm text-slate-600">
+                Discover pathways through teamwork, voice, and confidence.
+              </p>
+              <a
+                href="programs.html#leadership"
+                class="mt-4 inline-flex items-center justify-center gap-1 text-sm font-bold text-flameBlue transition group-hover:gap-2 hover:text-navy"
+              >
+                Learn More <i class="ti ti-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Featured Initiative Spotlight (Balanced 2-Column Layout + Crisp Gold Curve) -->
+        <div
+          class="reveal relative mt-12 overflow-hidden rounded-3xl bg-gradient-to-r from-[#061838] via-[#0B2D6B] to-[#0D4F9B] px-7 py-10 text-white shadow-xl sm:px-12 sm:py-12"
+          role="region"
+          aria-labelledby="spotlight-heading"
+        >
+          <!-- Crisp Subtle Bottom-Right Gold Accent Ribbon -->
+          <svg
+            class="pointer-events-none absolute right-0 bottom-0 z-[1] h-24 w-full"
+            viewBox="0 0 1200 100"
+            fill="none"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient id="spotlightGoldGrad" x1="350" y1="100" x2="1200" y2="10" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#D99B10" stop-opacity="0" />
+                <stop offset="45%" stop-color="#E8AC1C" stop-opacity="0.85" />
+                <stop offset="100%" stop-color="#F9D66B" stop-opacity="1" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M350,100 C740,94 1020,62 1200,4 L1200,32 C1020,78 740,98 350,100 Z"
+              fill="url(#spotlightGoldGrad)"
+            />
+          </svg>
+
+          <div class="relative z-10 grid items-center gap-10 lg:grid-cols-12">
+            <!-- Left Content -->
+            <div class="lg:col-span-7">
+              <span class="inline-block rounded-full bg-gradient-to-r from-flameYellow to-[#F6C84C] px-3.5 py-1 text-[11px] font-extrabold uppercase tracking-wider text-navy">
+                Featured Initiative
+              </span>
+              <h3 id="spotlight-heading" class="mt-3 font-display text-2xl font-extrabold text-white sm:text-3xl">
+                Flight &amp; Media Lab
+              </h3>
+              <p class="mt-2.5 max-w-xl text-sm leading-relaxed text-slate-200 sm:text-base">
+                Drone technology and podcasting for students in grades 5–9, integrating literacy,
+                mathematics, communication, and workforce exploration.
+              </p>
+
+              <div class="mt-7 flex flex-wrap items-center gap-6 sm:gap-8">
+                <div class="flex flex-col items-center text-center">
+                  <i class="ti ti-drone text-2xl text-flameYellow" aria-hidden="true"></i>
+                  <span class="mt-1.5 text-xs font-semibold leading-tight text-slate-100">Drone<br />Technology</span>
+                </div>
+                <span class="hidden h-10 w-px gold-rule-v sm:block" aria-hidden="true"></span>
+                <div class="flex flex-col items-center text-center">
+                  <i class="ti ti-microphone text-2xl text-flameYellow" aria-hidden="true"></i>
+                  <span class="mt-1.5 text-xs font-semibold leading-tight text-slate-100">Podcasting &amp;<br />Media Production</span>
+                </div>
+                <span class="hidden h-10 w-px gold-rule-v sm:block" aria-hidden="true"></span>
+                <div class="flex flex-col items-center text-center">
+                  <i class="ti ti-school text-2xl text-flameYellow" aria-hidden="true"></i>
+                  <span class="mt-1.5 text-xs font-semibold leading-tight text-slate-100">Grades 5–9</span>
+                </div>
+              </div>
+
+              <a
+                href="programs.html#flight-media-lab"
+                class="mt-7 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-flameYellow to-[#F4C244] px-5 py-2.5 text-sm font-bold text-navy shadow-sm transition hover:-translate-y-0.5"
+              >
+                Explore Flight &amp; Media Lab <i class="ti ti-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <!-- Right Dual Visual Showcase (Drone + Podcasting) -->
+            <div class="grid grid-cols-2 gap-4 lg:col-span-5">
+              <div class="overflow-hidden rounded-2xl border border-white/20 bg-navy/50 shadow-lg">
+                <img
+                  src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=600&q=80"
+                  alt="Quadcopter drone technology for student STEM exploration"
+                  loading="lazy"
+                  class="h-44 w-full object-cover sm:h-52"
+                  onerror="this.style.opacity='0'"
+                />
+                <div class="bg-navyDeep/80 px-3 py-2 text-center text-xs font-semibold text-flameYellow">
+                  Drone Flight &amp; STEM
+                </div>
+              </div>
+
+              <div class="mt-5 overflow-hidden rounded-2xl border border-flameYellow/40 bg-navy/50 shadow-lg">
+                <img
+                  src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=600&q=80"
+                  alt="Podcasting microphone and audio media setup"
+                  loading="lazy"
+                  class="h-44 w-full object-cover sm:h-52"
+                  onerror="this.style.opacity='0'"
+                />
+                <div class="bg-navyDeep/80 px-3 py-2 text-center text-xs font-semibold text-white">
+                  Podcast &amp; Media Studio
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Goals & Our Impact -->
+    <section class="bg-white py-20 sm:py-24" aria-labelledby="goals-heading">
+      <div class="mx-auto max-w-[1200px] px-5 sm:px-6">
+        <div class="grid items-center gap-10 lg:grid-cols-12">
+          <!-- Left Intro -->
+          <div class="reveal lg:col-span-3">
+            <div class="mb-3 flex items-center gap-3">
+              <span class="h-[3px] w-7 rounded-full bg-gradient-to-r from-flameYellow to-[#F6CC55]" aria-hidden="true"></span>
+              <span class="text-xs font-bold uppercase tracking-wider text-flameBlue">Our Goals</span>
+            </div>
+            <h2 id="goals-heading" class="font-display text-2xl font-extrabold text-navy sm:text-[1.85rem]">
+              Building a Brighter Future
+            </h2>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600">
+              Through applied learning, A.L.M.A. advances academic achievement, critical thinking,
+              and career readiness.
+            </p>
+            <a
+              href="about.html#goals"
+              class="mt-6 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-navy to-flameBlue px-5 py-2.5 text-sm font-bold text-white shadow-sm transition hover:-translate-y-0.5"
+            >
+              Learn More <i class="ti ti-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <!-- Center 4-over-2 Crosshair Grid -->
+          <div class="reveal lg:col-span-6 lg:border-l lg:border-slate-200 lg:pl-4">
+            <!-- Top Row: 4 Goals -->
+            <div class="grid grid-cols-2 divide-x divide-slate-200 border-b border-slate-200 sm:grid-cols-4">
+              <div class="flex flex-col items-center px-3 py-5 text-center">
+                <i class="ti ti-book-2 mb-2 text-2xl text-flameBlue" aria-hidden="true"></i>
+                <h3 class="font-display text-xs font-bold text-navy sm:text-sm">Strengthen Literacy</h3>
+              </div>
+              <div class="flex flex-col items-center px-3 py-5 text-center">
+                <i class="ti ti-calculator mb-2 text-2xl text-flameBlue" aria-hidden="true"></i>
+                <h3 class="font-display text-xs font-bold text-navy sm:text-sm">Improve Mathematics</h3>
+              </div>
+              <div class="flex flex-col items-center border-t border-slate-200 px-3 py-5 text-center sm:border-t-0">
+                <i class="ti ti-atom mb-2 text-2xl text-flameBlue" aria-hidden="true"></i>
+                <h3 class="font-display text-xs font-bold text-navy sm:text-sm">Expand Access to STEM</h3>
+              </div>
+              <div class="flex flex-col items-center border-t border-slate-200 px-3 py-5 text-center sm:border-t-0">
+                <i class="ti ti-trending-up mb-2 text-2xl text-flameBlue" aria-hidden="true"></i>
+                <h3 class="font-display text-xs font-bold text-navy sm:text-sm">Introduce Entrepreneurship</h3>
+              </div>
+            </div>
+
+            <!-- Bottom Row: 2 Centered Goals -->
+            <div class="grid grid-cols-1 divide-y divide-slate-200 sm:grid-cols-2 sm:divide-x sm:divide-y-0">
+              <div class="flex flex-col items-center px-4 py-6 text-center">
+                <i class="ti ti-users-group mb-2 text-2xl text-flameBlue" aria-hidden="true"></i>
+                <h3 class="font-display text-sm font-bold text-navy">Build Leadership &amp; Career Readiness</h3>
+              </div>
+              <div class="flex flex-col items-center px-4 py-6 text-center">
+                <i class="ti ti-heart-handshake mb-2 text-2xl text-flameBlue" aria-hidden="true"></i>
+                <h3 class="font-display text-sm font-bold text-navy">Strengthen Families &amp; Communities</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Warm Gold-Gradient Impact Card -->
+          <aside
+            class="reveal rounded-2xl border border-flameYellow/45 bg-gradient-to-br from-[#FFFDF4] via-[#FCEFB9] to-[#F7D774] p-7 shadow-sm lg:col-span-3"
+            aria-labelledby="impact-heading"
+          >
+            <div class="flex items-center justify-between">
+              <h3 id="impact-heading" class="font-display text-lg font-extrabold text-navy">Our Impact</h3>
+              <i class="ti ti-trophy text-3xl text-flameYellowHover" aria-hidden="true"></i>
+            </div>
+
+            <ul class="mt-4 space-y-3.5 border-t border-navy/10 pt-4">
+              <li class="border-b border-navy/10 pb-3">
+                <strong class="block text-sm font-bold text-navy">Applied Skill Growth</strong>
+                <span class="text-xs text-slate-700">Literacy &amp; math connected to practical tasks</span>
+              </li>
+              <li class="border-b border-navy/10 pb-3">
+                <strong class="block text-sm font-bold text-navy">Student Experiences</strong>
+                <span class="text-xs text-slate-700">Verified stories, milestones &amp; outcomes</span>
+              </li>
+              <li>
+                <strong class="block text-sm font-bold text-navy">Community Reach</strong>
+                <span class="text-xs text-slate-700">Partnering across Alabama schools &amp; families</span>
+              </li>
+            </ul>
+
+            <a
+              href="impact.html"
+              class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-navy transition hover:gap-2.5"
+            >
+              View Our Impact <i class="ti ti-arrow-right" aria-hidden="true"></i>
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get Involved Gradient Banner -->
+    <section class="relative overflow-hidden bg-navyDeep py-10 text-white sm:py-12" aria-labelledby="involve-heading">
+      <div class="absolute inset-0 z-[1]" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1400&q=80"
+          alt=""
+          loading="lazy"
+          class="h-full w-full object-cover opacity-20"
+          onerror="this.style.opacity='0'"
+        />
+      </div>
+      <div
+        class="absolute inset-0 z-[2] bg-gradient-to-r from-[#061838]/95 via-[#0B3574]/90 to-[#061838]/95"
+        aria-hidden="true"
+      ></div>
+
+      <div class="reveal relative z-10 mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-8 px-5 sm:px-6 lg:flex-row lg:items-center">
+        <div>
+          <h2 id="involve-heading" class="font-display text-2xl font-extrabold text-flameYellow sm:text-3xl">
+            Get Involved
+          </h2>
+          <p class="mt-1 text-sm text-slate-200 sm:text-base">
+            Together, we can create more opportunities for every learner.
+          </p>
+        </div>
+
+        <span class="hidden h-14 w-0.5 gold-rule-v lg:block" aria-hidden="true"></span>
+
+        <div class="flex flex-wrap items-center gap-6 sm:gap-9">
+          <a href="get-involved.html#support" class="group flex flex-col items-center gap-2 text-xs font-semibold text-white">
+            <span class="flex h-14 w-14 items-center justify-center rounded-full border-2 border-flameYellow bg-white/5 text-xl text-flameYellow transition group-hover:-translate-y-0.5 group-hover:bg-flameYellow group-hover:text-navy">
+              <i class="ti ti-heart-filled" aria-hidden="true"></i>
+            </span>
+            <span>Donate</span>
+          </a>
+          <a href="get-involved.html#partner" class="group flex flex-col items-center gap-2 text-xs font-semibold text-white">
+            <span class="flex h-14 w-14 items-center justify-center rounded-full border-2 border-flameYellow bg-white/5 text-xl text-flameYellow transition group-hover:-translate-y-0.5 group-hover:bg-flameYellow group-hover:text-navy">
+              <i class="ti ti-heart-handshake" aria-hidden="true"></i>
+            </span>
+            <span>Partner</span>
+          </a>
+          <a href="get-involved.html#volunteer" class="group flex flex-col items-center gap-2 text-xs font-semibold text-white">
+            <span class="flex h-14 w-14 items-center justify-center rounded-full border-2 border-flameYellow bg-white/5 text-xl text-flameYellow transition group-hover:-translate-y-0.5 group-hover:bg-flameYellow group-hover:text-navy">
+              <i class="ti ti-users" aria-hidden="true"></i>
+            </span>
+            <span>Volunteer</span>
+          </a>
+          <a href="news-events.html" class="group flex flex-col items-center gap-2 text-xs font-semibold text-white">
+            <span class="flex h-14 w-14 items-center justify-center rounded-full border-2 border-flameYellow bg-white/5 text-xl text-flameYellow transition group-hover:-translate-y-0.5 group-hover:bg-flameYellow group-hover:text-navy">
+              <i class="ti ti-calendar-event" aria-hidden="true"></i>
+            </span>
+            <span>Attend an Event</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="brand-edge" aria-hidden="true"></div>
+
+    <!-- News & Events -->
+    <section class="bg-gradient-to-b from-surfaceSoft to-white py-16 sm:py-20" aria-labelledby="news-heading">
+      <div class="mx-auto max-w-[1200px] px-5 sm:px-6">
+        <div class="grid items-start gap-10 lg:grid-cols-12">
+          <div class="reveal lg:col-span-3 lg:border-r lg:border-slate-200 lg:pr-8">
+            <h2 id="news-heading" class="font-display text-2xl font-extrabold text-navy">
+              News &amp; Events
+            </h2>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600">
+              Stay connected with A.L.M.A.’s latest updates, programs, and community events.
+            </p>
+            <a
+              href="news-events.html"
+              class="mt-5 inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-flameYellow to-[#F4C244] px-5 py-2 text-xs font-bold text-navy shadow-sm transition hover:-translate-y-0.5"
+            >
+              View All <i class="ti ti-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="grid gap-5 sm:grid-cols-3 lg:col-span-9">
+            <article class="reveal group flex flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-md">
+              <img
+                src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=500&q=80"
+                alt="Hands-on STEM innovation workshop"
+                loading="lazy"
+                class="h-32 w-full bg-slate-100 object-cover"
+                onerror="this.style.opacity='0'"
+              />
+              <div class="flex flex-1 flex-col p-5">
+                <span class="self-start rounded-full bg-goldSoft px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-navy">
+                  Programs
+                </span>
+                <h3 class="mt-2.5 font-display text-base font-bold text-navy">STEM &amp; Innovation Updates</h3>
+                <p class="mt-1.5 flex-1 text-xs leading-relaxed text-slate-600">
+                  Discover hands-on learning connecting math and science.
+                </p>
+                <a
+                  href="news-events.html"
+                  class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-flameBlue transition group-hover:gap-2"
+                >
+                  Learn More <i class="ti ti-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+
+            <article class="reveal group flex flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-md">
+              <img
+                src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=500&q=80"
+                alt="Drone technology in Flight & Media Lab"
+                loading="lazy"
+                class="h-32 w-full bg-slate-100 object-cover"
+                onerror="this.style.opacity='0'"
+              />
+              <div class="flex flex-1 flex-col p-5">
+                <span class="self-start rounded-full bg-goldSoft px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-navy">
+                  Featured
+                </span>
+                <h3 class="mt-2.5 font-display text-base font-bold text-navy">Flight &amp; Media Lab</h3>
+                <p class="mt-1.5 flex-1 text-xs leading-relaxed text-slate-600">
+                  Explore drone technology and media workshops for grades 5–9.
+                </p>
+                <a
+                  href="news-events.html"
+                  class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-flameBlue transition group-hover:gap-2"
+                >
+                  Learn More <i class="ti ti-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+
+            <article class="reveal group flex flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-md">
+              <img
+                src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=500&q=80"
+                alt="Community partners and educators collaborating"
+                loading="lazy"
+                class="h-32 w-full bg-slate-100 object-cover"
+                onerror="this.style.opacity='0'"
+              />
+              <div class="flex flex-1 flex-col p-5">
+                <span class="self-start rounded-full bg-goldSoft px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-navy">
+                  Community
+                </span>
+                <h3 class="mt-2.5 font-display text-base font-bold text-navy">Community Partnerships</h3>
+                <p class="mt-1.5 flex-1 text-xs leading-relaxed text-slate-600">
+                  Learn how schools and local groups collaborate with A.L.M.A.
+                </p>
+                <a
+                  href="news-events.html"
+                  class="mt-4 inline-flex items-center gap-1 text-xs font-bold text-flameBlue transition group-hover:gap-2"
+                >
+                  Learn More <i class="ti ti-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-b from-[#071D46] to-[#04122D] text-slate-200">
+    <div class="brand-edge" aria-hidden="true"></div>
+    
+    <div class="mx-auto grid max-w-[1200px] gap-10 px-5 py-14 sm:px-6 lg:grid-cols-12">
+      <div class="lg:col-span-4">
+        <div class="inline-block rounded-xl bg-white/95 px-3.5 py-2 shadow-sm">
+          <img
+            src="logo.png"
+            alt="A.L.M.A. — Applied Literacy & Mathematical Application"
+            class="h-14 w-auto object-contain"
+          />
+        </div>
+        <p class="mt-3 text-[11px] font-bold uppercase tracking-[0.18em] text-flameYellow">Exceptional Education Experience</p>
+<p class="mt-1 text-xs text-slate-300/80">Alabama-Registered Nonprofit Organization</p>
+      </div>
+
+      <div class="lg:col-span-4">
+        <h3 class="font-display text-sm font-bold text-flameYellow">Quick Links</h3>
+        <div class="mt-4 grid grid-cols-2 gap-4 text-sm">
+          <ul class="space-y-2.5">
+            <li><a href="index.html" class="transition hover:text-flameYellow">Home</a></li>
+            <li><a href="about.html" class="transition hover:text-flameYellow">About A.L.M.A.</a></li>
+            <li><a href="programs.html" class="transition hover:text-flameYellow">Programs &amp; Initiatives</a></li>
+            <li><a href="impact.html" class="transition hover:text-flameYellow">Our Impact</a></li>
+          </ul>
+          <ul class="space-y-2.5">
+            <li><a href="get-involved.html" class="transition hover:text-flameYellow">Get Involved</a></li>
+            <li><a href="news-events.html" class="transition hover:text-flameYellow">News &amp; Events</a></li>
+            <li><a href="contact.html" class="transition hover:text-flameYellow">Contact</a></li>
+            <li><a href="privacy.html" class="transition hover:text-flameYellow">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="lg:col-span-2 lg:border-x lg:border-white/10 lg:px-6">
+        <h3 class="font-display text-sm font-bold text-flameYellow">Contact Us</h3>
+        <ul class="mt-4 space-y-3 text-sm">
+          <li class="flex items-center gap-2.5">
+            <i class="ti ti-map-pin text-base text-flameYellow" aria-hidden="true"></i>
+            <span>Alabama, USA</span>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <i class="ti ti-mail text-base text-flameYellow" aria-hidden="true"></i>
+            <a href="contact.html" class="transition hover:text-flameYellow">Online Inquiry Form</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-2">
+        <h3 class="font-display text-sm font-bold text-flameYellow">Follow Us</h3>
+        <div class="mt-4 flex gap-2.5">
+          <a
+            href="contact.html#social"
+            aria-label="Facebook"
+            class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-lg text-white transition hover:bg-flameYellow hover:text-navy"
+          >
+            <i class="ti ti-brand-facebook" aria-hidden="true"></i>
+          </a>
+          <a
+            href="contact.html#social"
+            aria-label="YouTube"
+            class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-lg text-white transition hover:bg-flameYellow hover:text-navy"
+          >
+            <i class="ti ti-brand-youtube" aria-hidden="true"></i>
+          </a>
+          <a
+            href="contact.html#social"
+            aria-label="LinkedIn"
+            class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-lg text-white transition hover:bg-flameYellow hover:text-navy"
+          >
+            <i class="ti ti-brand-linkedin" aria-hidden="true"></i>
+          </a>
+          <a
+            href="contact.html#social"
+            aria-label="Instagram"
+            class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-lg text-white transition hover:bg-flameYellow hover:text-navy"
+          >
+            <i class="ti ti-brand-instagram" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-white/10 bg-[#030E24] py-4 text-xs text-slate-300/80">
+      <div class="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-3 px-5 sm:px-6">
+        <p>&copy; <span id="year"></span> A.L.M.A. — Applied Literacy &amp; Mathematical Application. All rights reserved.</p>
+        <p class="font-semibold text-flameYellow">Building Knowledge. Creating Opportunity.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
